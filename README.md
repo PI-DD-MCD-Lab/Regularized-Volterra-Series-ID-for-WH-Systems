@@ -1,6 +1,6 @@
 # Regularized Volterra identification of Wiener–Hammerstein systems
 
-Code accompanying **On Kernel Design for Regularized Volterra Series Identification of Wiener-Hammerstein Systems**, Yu Xu, Biqiang Mu and Tianshi Chen. Reference: [arXiv:2505.20747v1](https://arxiv.org/abs/2505.20747v1), 27 May 2025. The attached v1 is the release target; later development experiments are not assumed to belong to that version.
+Code accompanying **On Kernel Design for Regularized Volterra Series Identification of Wiener-Hammerstein Systems**, Yu Xu, Biqiang Mu and Tianshi Chen. Published in **Automatica**, vol. 179, article 112457, 2025. [Published paper](https://doi.org/10.1016/j.automatica.2025.112457). Preparation reference: [arXiv:2505.20747v1](https://arxiv.org/abs/2505.20747v1), 27 May 2025. The attached v1 is the release target; later development experiments are not assumed to belong to that version.
 
 ## Experiments
 
@@ -35,4 +35,22 @@ Excluded from the selected experiment folders: water-tank, Silverbox and separat
 
 ## Citation and licensing
 
-See `CITATION.cff`. Third-party code and attribution are described in [THIRD_PARTY.md](THIRD_PARTY.md). No new license is imposed on the author's code. Choose an author-approved license before advertising the repository as open source; retain third-party notices and terms.
+If you use this code in your work, please cite the following Automatica paper:
+
+> Yu Xu, Biqiang Mu, and Tianshi Chen, "On kernel design for regularized Volterra series identification of Wiener-Hammerstein systems," Automatica, vol. 179, article 112457, 2025. https://doi.org/10.1016/j.automatica.2025.112457
+
+```bibtex
+@article{Xu2025VolterraWH,
+  author  = {Xu, Yu and Mu, Biqiang and Chen, Tianshi},
+  title   = {On kernel design for regularized {Volterra} series identification of {Wiener-Hammerstein} systems},
+  journal = {Automatica},
+  volume  = {179},
+  pages   = {112457},
+  year    = {2025},
+  doi     = {10.1016/j.automatica.2025.112457}
+}
+```
+
+GitHub's "Cite this repository" feature uses [CITATION.cff](CITATION.cff) to provide this preferred paper citation.
+
+The authors' original code is released under the [MIT License](LICENSE). The citation request is an academic courtesy, not an additional condition of the MIT License. Third-party components retain their own notices and applicable license terms; see [THIRD_PARTY.md](THIRD_PARTY.md).

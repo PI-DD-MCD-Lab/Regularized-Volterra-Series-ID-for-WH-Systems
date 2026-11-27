@@ -1,6 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying paper when using this code."
-title: "On Kernel Design for Regularized Volterra Series Identification of Wiener-Hammerstein Systems"
+message: "If you use this code, please cite the Automatica paper below."
+title: "Regularized Volterra identification of Wiener-Hammerstein systems"
+type: software
+license: MIT
 authors:
   - family-names: Xu
     given-names: Yu
@@ -8,4 +10,20 @@ authors:
     given-names: Biqiang
   - family-names: Chen
     given-names: Tianshi
-url: "https://arxiv.org/abs/2505.20747"
+repository-code: "https://github.com/PI-DD-MCD-Lab/Regularized-Volterra-Series-ID-for-WH-Systems"
+preferred-citation:
+  type: article
+  title: "On kernel design for regularized Volterra series identification of Wiener-Hammerstein systems"
+  authors:
+    - family-names: Xu
+      given-names: Yu
+    - family-names: Mu
+      given-names: Biqiang
+    - family-names: Chen
+      given-names: Tianshi
+  journal: Automatica
+  volume: "179"
+  article-number: "112457"
+  year: 2025
+  doi: "10.1016/j.automatica.2025.112457"
+  url: "https://doi.org/10.1016/j.automatica.2025.112457"
