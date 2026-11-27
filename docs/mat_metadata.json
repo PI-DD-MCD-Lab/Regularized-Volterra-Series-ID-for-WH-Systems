@@ -1,0 +1,1823 @@
+[
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\Identifiability",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemOutPut",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0,
+      2,
+      -3
+    ],
+    "LinearSysOrder": 1,
+    "data_shape": [
+      1000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\RankStructures\\CostTest",
+    "fields": [
+      "data",
+      "Pi",
+      "Rho",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "h0",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      -0.08921438717990804,
+      -0.266331487717993,
+      0.9743258431177675,
+      0.6332767482329418
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      30000,
+      2
+    ],
+    "Pi_shape": [
+      30000,
+      2
+    ],
+    "Rho_shape": [
+      30000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\RankStructures\\sp\\Databank",
+    "fields": [
+      "data",
+      "Pi",
+      "Rho",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "h0",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0.43191714960201,
+      -0.7743999375154782,
+      -0.7038989191008871,
+      0.5083273050166
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      30000,
+      2
+    ],
+    "Pi_shape": [
+      30000,
+      2
+    ],
+    "Rho_shape": [
+      30000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\RankStructures\\smsp\\Databank",
+    "fields": [
+      "data",
+      "Pi",
+      "Rho",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "h0",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0.43191714960201,
+      -0.7743999375154782,
+      -0.7038989191008871,
+      0.5083273050166
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      30000,
+      2
+    ],
+    "Pi_shape": [
+      30000,
+      2
+    ],
+    "Rho_shape": [
+      30000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\RankStructures\\reg_Nfull\\Databank",
+    "fields": [
+      "data",
+      "Pi",
+      "Rho",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "h0",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0.43191714960201,
+      -0.7743999375154782,
+      -0.7038989191008871,
+      0.5083273050166
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      30000,
+      2
+    ],
+    "Pi_shape": [
+      30000,
+      2
+    ],
+    "Rho_shape": [
+      30000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\RankStructures\\reg_n\\Databank",
+    "fields": [
+      "data",
+      "Pi",
+      "Rho",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "h0",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0.43191714960201,
+      -0.7743999375154782,
+      -0.7038989191008871,
+      0.5083273050166
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      30000,
+      2
+    ],
+    "Pi_shape": [
+      30000,
+      2
+    ],
+    "Rho_shape": [
+      30000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability_gmle\\Databank\\M2N400n70snr10db_L1fix",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance",
+      "VarianceOfEachOrder"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability_gmle\\Databank\\M2N400n70snr1db_L1fix",
+    "fields": [
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "VarianceOfEachOrder",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 1.2589254117941673,
+    "PolyCoefficients": [
+      0,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability_gmle\\Databank\\M2N400n70snr20dbL1fix",
+    "fields": [
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "VarianceOfEachOrder",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 100,
+    "PolyCoefficients": [
+      0,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability_gmle\\Databank\\M2N400n70snr5db_L1ix",
+    "fields": [
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "VarianceOfEachOrder",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 3.1622776601683795,
+    "PolyCoefficients": [
+      0,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability_gmle\\Databank\\M3N400n70snr10db_L1fix",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance",
+      "VarianceOfEachOrder"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability_gmle\\Databank\\M3N400n70snr1db_L1fix",
+    "fields": [
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "VarianceOfEachOrder",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 1.2589254117941673,
+    "PolyCoefficients": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability_gmle\\Databank\\M3N400n70snr20dbL1fix",
+    "fields": [
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "VarianceOfEachOrder",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 100,
+    "PolyCoefficients": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability_gmle\\Databank\\M3N400n70snr5db_L1fix",
+    "fields": [
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "VarianceOfEachOrder",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 3.1622776601683795,
+    "PolyCoefficients": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability_gmle\\Databank\\M4N400n70snr10db_L1fix",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance",
+      "VarianceOfEachOrder"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability_gmle\\Databank\\M4N400n70snr1dbL1fix",
+    "fields": [
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "VarianceOfEachOrder",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 1.2589254117941673,
+    "PolyCoefficients": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability_gmle\\Databank\\M4N400n70snr20dbL1fix",
+    "fields": [
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "VarianceOfEachOrder",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 100,
+    "PolyCoefficients": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability_gmle\\Databank\\M4N400n70snr5db_L1fix",
+    "fields": [
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "VarianceOfEachOrder",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 3.1622776601683795,
+    "PolyCoefficients": [
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability\\Databank",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0.0,
+      -1.0771347451279238,
+      -3.4750028771434804,
+      0.7343609182666033,
+      1.4135653911403057
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      3000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerSystemVersion\\No_Identifiability\\Databank\\data_M3L20domsnr10n50N500",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      1.0,
+      -0.8828589421297004,
+      0.958751917160308,
+      -0.3851324192117106
+    ],
+    "LinearSysOrder": 20,
+    "data_shape": [
+      10000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\WH_test_L1L230withVarianceRatioConstraint\\No_identifiability_gmle\\Databank",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance",
+      "HmVar"
+    ],
+    "snr": 3.1622776601683795,
+    "PolyCoefficients": [
+      0.6365994749866921,
+      -0.2783675349598883,
+      0.29949295753334515,
+      -0.8604083546028356
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\WH_test_L1L230withVarianceRatioConstraint\\No_identifiability_gmle\\Databank\\M3N400L1L2_30n80snr1",
+    "fields": [
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "HmVar",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 1.2589254117941673,
+    "PolyCoefficients": [
+      0.6365994749866921,
+      -0.2783675349598883,
+      0.29949295753334515,
+      -0.8604083546028356
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\WH_test_L1L230withVarianceRatioConstraint\\No_identifiability_gmle\\Databank\\M3N400L1L2_30n80snr10",
+    "fields": [
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "HmVar",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0.6365994749866921,
+      -0.2783675349598883,
+      0.29949295753334515,
+      -0.8604083546028356
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\WH_test_L1L230withVarianceRatioConstraint\\No_identifiability_gmle\\Databank\\M3N400L1L2_30n80snr5",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance",
+      "HmVar"
+    ],
+    "snr": 3.1622776601683795,
+    "PolyCoefficients": [
+      0.6365994749866921,
+      -0.2783675349598883,
+      0.29949295753334515,
+      -0.8604083546028356
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\WHtype_LTI\\Databank",
+    "fields": [
+      "SecondOrderVolterraKernel",
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "LinearSystem3",
+      "LinearSystemPoles3",
+      "LinearSystemImpulseResponse3",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "NoiseVariance"
+    ],
+    "snr": 3.1622776601683795,
+    "LinearSysOrder": 10,
+    "data_shape": [
+      5000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\WHtype_LTI\\Databank\\FilteredMultisineInput_L2",
+    "fields": [
+      "SecondOrderVolterraKernel",
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "LinearSystem3",
+      "LinearSystemPoles3",
+      "LinearSystemImpulseResponse3",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "NoiseVariance"
+    ],
+    "snr": 100,
+    "LinearSysOrder": 10,
+    "data_shape": [
+      5000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\WHtype_LTI\\Databank\\FilteredMultisineInput_L30",
+    "fields": [
+      "SecondOrderVolterraKernel",
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "LinearSystem3",
+      "LinearSystemPoles3",
+      "LinearSystemImpulseResponse3",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "NoiseVariance"
+    ],
+    "snr": 100,
+    "LinearSysOrder": 10,
+    "data_shape": [
+      5000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\WHtype_LTI\\Databank\\GaussianInput",
+    "fields": [
+      "SecondOrderVolterraKernel",
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "LinearSystem3",
+      "LinearSystemPoles3",
+      "LinearSystemImpulseResponse3",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "NoiseVariance"
+    ],
+    "snr": 100,
+    "LinearSysOrder": 10,
+    "data_shape": [
+      5000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\WHtype_LTI\\Databank\\review1_simu",
+    "fields": [
+      "SecondOrderVolterraKernel",
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "LinearSystem3",
+      "LinearSystemPoles3",
+      "LinearSystemImpulseResponse3",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "NoiseVariance"
+    ],
+    "snr": 100,
+    "LinearSysOrder": 10,
+    "data_shape": [
+      5000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\WHtype_LTI\\Databank\\review3_simu",
+    "fields": [
+      "SecondOrderVolterraKernel",
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "LinearSystem3",
+      "LinearSystemPoles3",
+      "LinearSystemImpulseResponse3",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "NoiseVariance"
+    ],
+    "snr": 100,
+    "LinearSysOrder": 10,
+    "data_shape": [
+      5000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank",
+    "fields": [
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 3.1622776601683795,
+    "PolyCoefficients": [
+      -0.13050019399959034,
+      -0.4816445454242436,
+      0.03433462070497617,
+      0.4775098373065745
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\test",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance",
+      "HmVar"
+    ],
+    "snr": 100,
+    "PolyCoefficients": [
+      0.7257584002533932,
+      0.5467504063596893,
+      -0.12964403815348058,
+      0.06492905391135717
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2r30\\M2N400n80snr10_L1_15dd_L2_30",
+    "fields": [
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "HmVar",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      -0.6953761659256648,
+      0.466801506278685,
+      0.7471753519333639
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2r30\\M2N400n80snr1_L1_15dd_L2_30",
+    "fields": [
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "HmVar",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 1.2589254117941673,
+    "PolyCoefficients": [
+      -0.6953761659256648,
+      0.466801506278685,
+      0.7471753519333639
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2r30\\M2N400n80snr5_L1_15dd_L2_30",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance",
+      "HmVar"
+    ],
+    "snr": 3.1622776601683795,
+    "PolyCoefficients": [
+      -0.6953761659256648,
+      0.466801506278685,
+      0.7471753519333639
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2r30\\M3N400n80snr10_L1_15dd_L2_30",
+    "fields": [
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "HmVar",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      -0.3329910881155579,
+      0.19299603197282278,
+      0.883290889579454,
+      -0.689651896443545
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2r30\\M3N400n80snr1_L1_15dd_L2_30",
+    "fields": [
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "HmVar",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 1.2589254117941673,
+    "PolyCoefficients": [
+      -0.3329910881155579,
+      0.19299603197282278,
+      0.883290889579454,
+      -0.689651896443545
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2r30\\M3N400n80snr5_L1_15dd_L2_30",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance",
+      "HmVar"
+    ],
+    "snr": 3.1622776601683795,
+    "PolyCoefficients": [
+      -0.3329910881155579,
+      0.19299603197282278,
+      0.883290889579454,
+      -0.689651896443545
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2fix\\M2n80N400L1_15L2_2fixSNR10dB_Gaussianinput_DominantDynamics",
+    "fields": [
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "ratioM",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      -0.6248159854751543,
+      -0.4816445454242436,
+      0.03433462070497617
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2fix\\M2n80N400L1_15L2_2fixSNR1dB_Gaussianinput_DominantDynamics",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance",
+      "ratioM"
+    ],
+    "snr": 1.2589254117941673,
+    "PolyCoefficients": [
+      -0.6248159854751543,
+      -0.4816445454242436,
+      0.03433462070497617
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2fix\\M2n80N400L1_15L2_2fixSNR5dB_Gaussianinput_DominantDynamics",
+    "fields": [
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "ratioM",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 3.1622776601683795,
+    "PolyCoefficients": [
+      -0.6248159854751543,
+      -0.4816445454242436,
+      0.03433462070497617
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_1\\M2n50N500L30SNR20dB_Gaussianinput",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 100,
+    "PolyCoefficients": [
+      0.4474176557499143,
+      -0.4816445454242436,
+      0.03433462070497617
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_1\\M2n80N400L30SNR10dB_Gaussianinput",
+    "fields": [
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0.4474176557499143,
+      -0.4816445454242436,
+      0.03433462070497617
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_1\\M3n50N500L30SNR20dB_Gaussianinput",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "snr",
+      "h0",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 100,
+    "PolyCoefficients": [
+      -0.13050019399959034,
+      -0.4816445454242436,
+      0.03433462070497617,
+      0.4775098373065745
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_1\\M3n80N400L30SNR10dB_Gaussianinput",
+    "fields": [
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      -0.13050019399959034,
+      -0.4816445454242436,
+      0.03433462070497617,
+      0.4775098373065745
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_1\\M3n80N400L30SNR5dB_Gaussianinput",
+    "fields": [
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "h0",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "snr",
+      "data",
+      "noise",
+      "NoiseVariance"
+    ],
+    "snr": 3.1622776601683795,
+    "PolyCoefficients": [
+      -0.13050019399959034,
+      -0.4816445454242436,
+      0.03433462070497617,
+      0.4775098373065745
+    ],
+    "LinearSysOrder": 30,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_Identifiability\\Databank",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      1.0,
+      -0.4816445454242436,
+      0.03433462070497617,
+      0.4775098373065745
+    ],
+    "LinearSysOrder": 20,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_Identifiability\\Databank\\Data_M3L1snr10N100n20",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      1.0,
+      0.6799319932976908,
+      0.7254668839371621,
+      -0.7522203364790596
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      1000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\pgwienertar\\pgwiener\\databank",
+    "fields": [
+      "tVec",
+      "u",
+      "uv",
+      "ut",
+      "gtrue",
+      "ytrue",
+      "yvtrue",
+      "yttrue",
+      "z",
+      "y",
+      "yv",
+      "yt",
+      "e",
+      "sys",
+      "nonl"
+    ],
+    "u_shape": [
+      250
+    ],
+    "uv_shape": [
+      250
+    ],
+    "ut_shape": [
+      500
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\pgwienertar\\pgwiener\\Identifiability",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemOutPut",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0,
+      2,
+      -3
+    ],
+    "LinearSysOrder": 1,
+    "data_shape": [
+      1000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\pgwienertar\\pgwiener\\No_Identifiability_gmle\\Databank",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem",
+      "LinearSystemPoles",
+      "LinearSystemImpulseResponse",
+      "LinearSystemOutput",
+      "h0",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance",
+      "VarianceOfEachOrder"
+    ],
+    "snr": 10,
+    "PolyCoefficients": [
+      0,
+      1,
+      1
+    ],
+    "LinearSysOrder": 15,
+    "data_shape": [
+      4000,
+      2
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\pgwienertar\\pgwiener\\databank\\final_delay",
+    "fields": [
+      "tVec",
+      "u",
+      "uv",
+      "ut",
+      "gtrue",
+      "ytrue",
+      "yvtrue",
+      "yttrue",
+      "z",
+      "y",
+      "yv",
+      "yt",
+      "e",
+      "sys",
+      "nonl"
+    ],
+    "u_shape": [
+      250
+    ],
+    "uv_shape": [
+      250
+    ],
+    "ut_shape": [
+      500
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\pgwienertar\\pgwiener\\databank\\MC_M2",
+    "fields": [
+      "tVec",
+      "u",
+      "uv",
+      "ut",
+      "ytrue",
+      "yvtrue",
+      "yttrue",
+      "z",
+      "y",
+      "yv",
+      "yt",
+      "e",
+      "sys",
+      "nonl"
+    ],
+    "u_shape": [
+      250
+    ],
+    "uv_shape": [
+      250
+    ],
+    "ut_shape": [
+      500
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\pgwienertar\\pgwiener\\databank\\MC_M3",
+    "fields": [
+      "tVec",
+      "u",
+      "uv",
+      "ut",
+      "ytrue",
+      "yvtrue",
+      "yttrue",
+      "z",
+      "y",
+      "yv",
+      "yt",
+      "e",
+      "sys",
+      "nonl"
+    ],
+    "u_shape": [
+      250
+    ],
+    "uv_shape": [
+      250
+    ],
+    "ut_shape": [
+      500
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\pgwienertar\\pgwiener\\databank\\6dsys\\exp1_saturation_N1000",
+    "fields": [
+      "tVec",
+      "u",
+      "uv",
+      "ut",
+      "ytrue",
+      "yvtrue",
+      "yttrue",
+      "z",
+      "y",
+      "yv",
+      "yt",
+      "e",
+      "nonl"
+    ],
+    "u_shape": [
+      500
+    ],
+    "uv_shape": [
+      500
+    ],
+    "ut_shape": [
+      1000
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\pgwienertar\\pgwiener\\databank\\6dsys\\exp1_saturation_N500",
+    "fields": [
+      "tVec",
+      "u",
+      "uv",
+      "ut",
+      "ytrue",
+      "yvtrue",
+      "yttrue",
+      "z",
+      "y",
+      "yv",
+      "yt",
+      "e",
+      "nonl"
+    ],
+    "u_shape": [
+      250
+    ],
+    "uv_shape": [
+      250
+    ],
+    "ut_shape": [
+      500
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\pgwienertar\\pgwiener\\databank\\6dsys\\lineartestsnr10",
+    "fields": [
+      "tVec",
+      "u",
+      "uv",
+      "ut",
+      "ytrue",
+      "yvtrue",
+      "yttrue",
+      "z",
+      "y",
+      "yv",
+      "yt",
+      "e",
+      "nonl"
+    ],
+    "u_shape": [
+      250
+    ],
+    "uv_shape": [
+      250
+    ],
+    "ut_shape": [
+      500
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\pgwienertar\\pgwiener\\databank\\6dsys\\lineartestsnr5",
+    "fields": [
+      "tVec",
+      "u",
+      "uv",
+      "ut",
+      "ytrue",
+      "yvtrue",
+      "yttrue",
+      "z",
+      "y",
+      "yv",
+      "yt",
+      "e",
+      "nonl"
+    ],
+    "u_shape": [
+      250
+    ],
+    "uv_shape": [
+      250
+    ],
+    "ut_shape": [
+      500
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\pgwienertar\\pgwiener\\databank\\4dsys\\linear5db",
+    "fields": [
+      "tVec",
+      "u",
+      "uv",
+      "ut",
+      "ytrue",
+      "yvtrue",
+      "yttrue",
+      "z",
+      "y",
+      "yv",
+      "yt",
+      "e",
+      "sys",
+      "nonl"
+    ],
+    "u_shape": [
+      300
+    ],
+    "uv_shape": [
+      300
+    ],
+    "ut_shape": [
+      600
+    ]
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\GeneralVersion\\Databank",
+    "fields": [
+      "data",
+      "ytrue",
+      "LinearSystem1",
+      "LinearSystemPoles1",
+      "LinearSystemImpulseResponse1",
+      "LinearSystem2",
+      "LinearSystemPoles2",
+      "LinearSystemImpulseResponse2",
+      "snr",
+      "noise",
+      "LinearSysOrder",
+      "PolyCoefficients",
+      "NoiseVariance"
+    ],
+    "snr": 100,
+    "PolyCoefficients": [
+      1.0,
+      0.9940021810204125,
+      -0.026020438910839827
+    ],
+    "LinearSysOrder": 1,
+    "data_shape": [
+      1000,
+      2
+    ]
+  }
+]

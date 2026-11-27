@@ -1,0 +1,34 @@
+[
+  {
+    "experiment": "D1",
+    "files": 579,
+    "bytes": 97859247,
+    "sha256": "9aced880f8df500720ec69180ab2d5eaf3ce0b06fa060c5df11d4b4832a349d1",
+    "url": "https://drive.google.com/file/d/1esQjobB3U8wH45uOE3jdxuTaABZifnhP/view",
+    "upload_status": "uploaded; size verified"
+  },
+  {
+    "experiment": "D2",
+    "files": 1696,
+    "bytes": 300915349,
+    "sha256": "5cdd840e7b9876dffa4c90f3e569d502b22be30ed297b17f163d762e26b59b1e",
+    "url": null,
+    "upload_status": "blocked by automatic review; explicit destination approval requested"
+  },
+  {
+    "experiment": "D3",
+    "files": 616,
+    "bytes": 4626585,
+    "sha256": "17bd2587989857739d033f4ef5ded382e01c0674e6394e138d5c799f968ae466",
+    "url": "https://drive.google.com/file/d/11HziGGe9LpzNy72BxWDPR1iEvLicwZvF/view",
+    "upload_status": "uploaded; size verified"
+  },
+  {
+    "experiment": "D4",
+    "files": 1432,
+    "bytes": 376814623,
+    "sha256": "43ea983f4e965825f6f7d69b2afe3fb6bb7af9b1e7590b35d564c8193bbf9872",
+    "url": null,
+    "upload_status": "blocked by automatic review; explicit destination approval requested"
+  }
+]

@@ -1,0 +1,9 @@
+*.mat
+*.asv
+*.m~
+*.mex*
+*.zip
+*.7z
+.DS_Store
+/results/
+/data/downloads/

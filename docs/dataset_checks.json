@@ -1,0 +1,74 @@
+[
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\WHtype_LTI\\Databank\\FilteredMultisineInput_L2",
+    "count": 80,
+    "shape_and_linear_snr": {
+      "((5000, 2), 100.0)": 80
+    },
+    "errors": []
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_1\\M2n80N400L30SNR10dB_Gaussianinput",
+    "count": 200,
+    "shape_and_linear_snr": {
+      "((4000, 2), 10.0)": 200
+    },
+    "errors": []
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_1\\M3n80N400L30SNR10dB_Gaussianinput",
+    "count": 200,
+    "shape_and_linear_snr": {
+      "((4000, 2), 10.0)": 200
+    },
+    "errors": []
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2r30\\M2N400n80snr10_L1_15dd_L2_30",
+    "count": 200,
+    "shape_and_linear_snr": {
+      "((4000, 2), 10.0)": 200
+    },
+    "errors": []
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2r30\\M2N400n80snr1_L1_15dd_L2_30",
+    "count": 200,
+    "shape_and_linear_snr": {
+      "((4000, 2), 1.258925)": 200
+    },
+    "errors": []
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2r30\\M2N400n80snr5_L1_15dd_L2_30",
+    "count": 200,
+    "shape_and_linear_snr": {
+      "((4000, 2), 3.162278)": 200
+    },
+    "errors": []
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2r30\\M3N400n80snr10_L1_15dd_L2_30",
+    "count": 200,
+    "shape_and_linear_snr": {
+      "((4000, 2), 10.0)": 200
+    },
+    "errors": []
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2r30\\M3N400n80snr1_L1_15dd_L2_30",
+    "count": 200,
+    "shape_and_linear_snr": {
+      "((4000, 2), 1.258925)": 200
+    },
+    "errors": []
+  },
+  {
+    "folder": "VolterraSeriesIDv2\\WienerHammersteinVersion\\No_identifiability_gmle\\Databank\\exp3_2_L2r30\\M3N400n80snr5_L1_15dd_L2_30",
+    "count": 200,
+    "shape_and_linear_snr": {
+      "((4000, 2), 3.162278)": 200
+    },
+    "errors": []
+  }
+]
